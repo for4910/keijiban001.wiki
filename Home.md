@@ -1,1 +1,1 @@
-<a href="for4910.github.io/keijiban">URL</a>
+for4910.github.io/keijiban
